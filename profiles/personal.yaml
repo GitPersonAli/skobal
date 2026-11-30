@@ -3,4 +3,5 @@ targets:
 - claude
 skills:
 - codex-control
+- design-studio
 - dispatch-or-direct

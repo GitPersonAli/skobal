@@ -12,7 +12,7 @@ skills:
   targets:
   - claude
 - name: design-studio
-  version: 0.2.0
+  version: 0.3.0
   schema_version: 1
   description: Coordinate independent product design proposals, department decisions, and optional validation modules into one integrated experience.
   path: skills/design-studio

@@ -20,7 +20,7 @@ codex-control automatically.
 
 ## design-studio
 
-Give the studio a product, a user goal, and the deliverable you want. A full redesign uses five departments with three independent Sol contributors and one Astra manager each. The director coordinates decisions across teams. Select fewer departments, change staffing, or add a validation module in the same request.
+Give the studio a product, a user goal, and the deliverable you want. A full redesign uses five departments, each with three independent contributors using the execution model and one manager using the intelligence model. The director coordinates decisions across teams. Select fewer departments, change staffing, or add a validation module in the same request. [Model roles](../skills/design-studio/SKILL.md#model-roles)
 
 > Use $design-studio to redesign the mini app around the jobs people used the PHP bot for. Check legacy parity, test the new flows with ten synthetic users, and implement the result on a dedicated branch.
 
