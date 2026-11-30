@@ -1,7 +1,8 @@
-# Skobal reference
+# Legacy `skillctl` reference
 
-Deep documentation moved out of the README. The README covers install and daily
-use; this file covers internals, guarantees, and edge cases.
+This reference documents the existing `skillctl` implementation and its
+operating model. See the [project README](../../README.md) for current skill
+installation instructions.
 
 ## Architecture
 
@@ -50,7 +51,7 @@ repository-relative `path`, and `targets` (plus description and tags).
 ```bash
 ./skillctl sync --profile personal --dry-run
 ./skillctl sync --profile personal
-./skillctl sync --profile work --target cursor
+./skillctl sync --profile work --target claude
 ./skillctl sync --profile personal --copy
 ./skillctl sync --profile personal --prune
 ```

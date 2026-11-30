@@ -1,9 +1,8 @@
 # Skills catalog
 
-Short description of every skill, then how to use each in detail. Skills are
-installed by profile sync (`./skillctl sync --profile personal`) and load
-automatically in the agent when their trigger conditions match — no manual
-setup beyond sync.
+Follow the [installation instructions](../README.md#install-with-skillssh) to
+add a skill to your agent. The workflows below list their runtime requirements
+and show how to invoke them.
 
 ## At a glance
 
@@ -19,6 +18,8 @@ invoked alone; when dispatch-or-direct lands on dispatch, it invokes
 codex-control automatically.
 
 ## design-studio
+
+Use Claude Code, Codex, or another agent runtime that can delegate to independent agents.
 
 Give the studio a product, a user goal, and the deliverable you want. A full redesign uses five departments, each with three independent contributors using the execution model and one manager using the intelligence model. The director coordinates decisions across teams. Select fewer departments, change staffing, or add a validation module in the same request. [Model roles](../skills/design-studio/SKILL.md#model-roles)
 
@@ -37,6 +38,9 @@ A one-off team or test can be described in the brief. To reuse it across project
 **Short:** cost-benefit gate for offloading. Estimates hand-off + monitoring +
 review versus doing the work directly, announces the estimate to the user,
 picks the branch (asking when it's close), and preflights the Codex pipeline.
+
+To use the dispatch branch in Claude Code, install `codex-control` alongside
+this skill and complete the [Codex setup](#requirements).
 
 ### When it triggers
 
